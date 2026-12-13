@@ -1,6 +1,6 @@
 # Sedat Pehlivantürk
 
-Head of SEO who treats search as an engineering problem. I combine technical SEO with Python, APIs and workflow automation to build systems that scale: monitoring, indexing, content distribution and brand protection.
+Digital Marketing & Growth Manager with 13+ years across performance marketing, SEO, data analytics and marketing automation. I build data-driven growth systems that combine paid, organic and AI-powered automation to maximise output and keep acquisition costs low.
 
 **Website:** [sedatpehlivanturk.com](https://sedatpehlivanturk.com/)
 
